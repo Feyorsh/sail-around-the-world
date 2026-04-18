@@ -3,5 +3,9 @@ package main
 import "fmt"
 
 func main() {
-	fmt.Printline("Hodi baharini, mabaharia!")
+	fmt.Println("Hodi baharini, mabaharia!")
+}
+
+func run() {
+	panic("no")
 }
